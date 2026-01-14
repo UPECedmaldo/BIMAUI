@@ -1,0 +1,72 @@
+[
+    {
+        "id": 1,
+        "titre": "Jeux Vidéo",
+        "count": 200,
+        "description": "Tout sur les jeux vidéo et l'industrie du gaming",
+        "image": "dotnet_bot.png"
+    },
+    {
+        "id": 2,
+        "titre": "Cinéma",
+        "count": 150,
+        "description": "Films cultes, nouveautés et critiques cinéma",
+        "image": "dotnet_bot.png"
+    },
+    {
+        "id": 3,
+        "titre": "Séries TV",
+        "count": 120,
+        "description": "Les meilleures séries du moment et classiques",
+        "image": "dotnet_bot.png"
+    },
+    {
+        "id": 4,
+        "titre": "Musique",
+        "count": 180,
+        "description": "Genres, artistes et histoire de la musique",
+        "image": "dotnet_bot.png"
+    },
+    {
+        "id": 5,
+        "titre": "Livres",
+        "count": 140,
+        "description": "Romans, BD, mangas et essais littéraires",
+        "image": "dotnet_bot.png"
+    },
+    {
+        "id": 6,
+        "titre": "Sport",
+        "count": 170,
+        "description": "Football, basketball, tennis et autres sports",
+        "image": "dotnet_bot.png"
+    },
+    {
+        "id": 7,
+        "titre": "Cuisine",
+        "count": 90,
+        "description": "Recettes, techniques et actualité culinaire",
+        "image": "dotnet_bot.png"
+    },
+    {
+        "id": 8,
+        "titre": "Voyage",
+        "count": 110,
+        "description": "Destinations, conseils et expériences de voyage",
+        "image": "dotnet_bot.png"
+    },
+    {
+        "id": 9,
+        "titre": "Technologie",
+        "count": 130,
+        "description": "Innovations, gadgets et tendances high-tech",
+        "image": "dotnet_bot.png"
+    },
+    {
+        "id": 10,
+        "titre": "Science-fiction & Fantastique",
+        "count": 100,
+        "description": "Œuvres majeures de la SF et du fantastique",
+        "image": "dotnet_bot.png"
+    }
+]

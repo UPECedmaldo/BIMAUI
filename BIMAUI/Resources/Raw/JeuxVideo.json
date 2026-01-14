@@ -1,0 +1,9 @@
+[
+    {
+        "titre": "Jeux Vidéo",
+        "auteur": "Auteur inconnu",
+        "description": "Tout sur les jeux vidéo et l'industrie du gaming",
+        "prix": 15.5,
+        "icon": "dotnet_bot.png"
+    }
+]

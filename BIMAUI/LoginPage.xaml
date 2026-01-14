@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BIMAUI.LoginPage"
+             Title="Se connecter"
+             Shell.BackgroundColor="DarkViolet"
+             Shell.TitleColor="White">
+
+    <VerticalStackLayout Margin="20">
+        <Grid Margin="0,0,0,20">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition/>
+                <ColumnDefinition Width="2*"/>
+            </Grid.ColumnDefinitions>
+            <Image Source="icon_login.jpg"/>
+
+            <StackLayout Grid.Column="1">
+                <Label Text="Connexion" FontSize="24" FontAttributes="Bold"/>
+                <Label Text="Connectez vous pour accéder à votre bibliothèque" FontSize="18"/>
+            </StackLayout>
+
+        </Grid>
+
+        <Frame Padding="10,0" BorderColor="Aqua" Margin="0,0,0,20">
+            <Entry Placeholder="Pseudo" x:Name="pseudo"/>
+        </Frame>
+
+        <Frame Padding="10,0" BorderColor="Aqua" Margin="0,0,0,20">
+            <Entry Placeholder="PasswOrd" IsPassword="True" x:Name="pass"/>
+
+        </Frame>
+        <HorizontalStackLayout>
+            <CheckBox />
+            <Label Text="Se souvenir de moi" Padding="0,11" />
+
+        </HorizontalStackLayout>
+        <Button Text="Se connecter"
+            WidthRequest="250"
+            Margin="0,40,0,40"
+            BackgroundColor="OrangeRed"
+            FontSize="16"
+            Clicked="Button_Clicked"/>
+        <Button  Text="Réinitialisez votre mot de passe"
+            TextColor="DarkGrey" 
+            Background="White"
+            WidthRequest="300"
+            FontSize="16"
+            Clicked="Button_Clicked_1"/>    
+    </VerticalStackLayout>
+</ContentPage>

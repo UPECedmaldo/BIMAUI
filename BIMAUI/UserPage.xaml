@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BIMAUI.UserPage"
+             Title="Profil Utilisateur"
+             Shell.BackgroundColor="BlueViolet"
+             Shell.TitleColor="White">
+    <ContentPage.ToolbarItems>
+        <ToolbarItem>
+
+            <ToolbarItem.IconImageSource>
+                <FontImageSource FontFamily="MaterialIconsRegular" 
+                    Glyph="&#xea19;"
+                    FontAutoScalingEnabled="True"/>
+            </ToolbarItem.IconImageSource>
+        </ToolbarItem>
+
+    </ContentPage.ToolbarItems>
+
+    <VerticalStackLayout Padding="20">
+        <Grid RowDefinitions="Auto, Auto, Auto" ColumnDefinitions="*,*">
+            <!-- Image du profil -->
+            <Image Grid.Row="0" Grid.ColumnSpan="1"
+                   Source="dotnet_bot.png"
+                   WidthRequest="100"
+                   HeightRequest="100"
+                   Aspect="AspectFill"
+                   HorizontalOptions="Center"
+                   Margin="0,10,0,10" />
+            <Label Grid.Row="0" Grid.Column="2"
+                   Text="Nom Prenom"
+                   FontAttributes="Bold"
+                   VerticalTextAlignment="Start"
+                   FontSize="Large"/>
+            <Label Grid.Row="0" Grid.Column="2"
+                   Text="Lorem ipsum dolorsit amet, consectetur adipiscing elit"
+                   FontAttributes="Italic"
+                   VerticalTextAlignment="Center"
+                   FontSize="Small"/>
+
+            <!-- Nom de l'utilisateur -->
+            <Label Grid.Row="1" Grid.Column="0"
+                   Text="Nom :"
+                   FontAttributes="Bold"
+                   VerticalTextAlignment="Center" />
+            <Label Grid.Row="1" Grid.Column="1"
+                   Text="John Doe"
+                   VerticalTextAlignment="Center" />
+
+            <!-- Email de l'utilisateur -->
+            <Label Grid.Row="2" Grid.Column="0"
+                   Text="Email :"
+                   FontAttributes="Bold"
+                   VerticalTextAlignment="Center" />
+            <Label Grid.Row="2" Grid.Column="1"
+                   Text="johndoe@example.com"
+                   VerticalTextAlignment="Center" />
+        </Grid>
+
+        <!-- Toggle Buttons avec labels sur la même ligne -->
+        <Grid RowDefinitions="Auto, Auto, Auto, Auto" ColumnDefinitions="*,*" Margin="0,20,0,0">
+            <Label Grid.Row="0" Grid.Column="0" 
+                   Text="Activer Notifications :"
+                   FontAttributes="Bold"
+                   VerticalTextAlignment="Center" 
+                   HorizontalTextAlignment="Start"/>
+            <Switch Grid.Row="0" Grid.Column="1" 
+                    IsToggled="False"
+                    VerticalOptions="Center"
+                    HorizontalOptions="End"/>
+
+            <Label Grid.Row="1" Grid.Column="0" 
+                   Text="2"
+                   FontAttributes="Bold"
+                   VerticalTextAlignment="Center" 
+                   HorizontalTextAlignment="Start"/>
+            <Switch Grid.Row="1" Grid.Column="1" 
+                    IsToggled="False"
+                    VerticalOptions="Center"
+                    HorizontalOptions="End"/>
+
+            <Label Grid.Row="2" Grid.Column="0" 
+                   Text="3"
+                   FontAttributes="Bold"
+                   VerticalTextAlignment="Center" 
+                   HorizontalTextAlignment="Start"/>
+            <Switch Grid.Row="2" Grid.Column="1" 
+                    IsToggled="False"
+                    VerticalOptions="Center"
+                    HorizontalOptions="End"/>
+
+            <Label Grid.Row="3" Grid.Column="0" 
+                   Text="4"
+                   FontAttributes="Bold"
+                   VerticalTextAlignment="Center" 
+                   HorizontalTextAlignment="Start"/>
+            <Switch Grid.Row="3" Grid.Column="1" 
+                    IsToggled="False"
+                    VerticalOptions="Center"
+                    HorizontalOptions="End"/>
+        </Grid>
+
+        <Button Padding="0"
+                Text="Se connecter"
+                WidthRequest="250"
+                Margin="0,40,0,40"
+                BackgroundColor="OrangeRed"
+                FontSize="16"
+                Clicked="Button_Clicked"/>
+        <Button Text="Login"
+                TextColor="DarkGrey" 
+                Background="White"
+                WidthRequest="300"
+                FontSize="16"
+                Clicked="Button_Clicked_1"/>
+    </VerticalStackLayout>
+</ContentPage>
